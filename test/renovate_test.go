@@ -16,6 +16,20 @@ func TestCustomManagersRegexExtraction(t *testing.T) {
 		expects []expect
 	}{
 		{
+			name:    "apm",
+			caseDir: "features-custom-managers/apm",
+			expects: []expect{
+				{dep: dep{DepName: "microsoft/apm", CurrentValue: "0.8.0", Datasource: "github-tags"}},
+			},
+		},
+		{
+			name:    "aws-cli",
+			caseDir: "features-custom-managers/aws-cli",
+			expects: []expect{
+				{dep: dep{DepName: "aws/aws-cli", CurrentValue: "2.43.5", Datasource: "github-tags"}},
+			},
+		},
+		{
 			name:    "browsers",
 			caseDir: "features-custom-managers/browsers",
 			expects: []expect{
@@ -35,6 +49,15 @@ func TestCustomManagersRegexExtraction(t *testing.T) {
 			caseDir: "features-custom-managers/claude-code",
 			expects: []expect{
 				{dep: dep{DepName: "anthropics/claude-code", CurrentValue: "0.7.5", Datasource: "github-tags"}},
+			},
+		},
+		{
+			name:    "docker-in",
+			caseDir: "features-custom-managers/docker-in",
+			expects: []expect{
+				{dep: dep{DepName: "docker/cli", CurrentValue: "27.1.0", Datasource: "github-tags"}},
+				{dep: dep{DepName: "docker/compose", CurrentValue: "2.29.2", Datasource: "github-tags"}},
+				{dep: dep{DepName: "docker/buildx", CurrentValue: "0.16.2", Datasource: "github-tags"}},
 			},
 		},
 		{
@@ -189,6 +212,13 @@ func TestCustomManagersRegexExtraction(t *testing.T) {
 			caseDir: "features-custom-managers/zig",
 			expects: []expect{
 				{dep: dep{DepName: "ziglang/zig", CurrentValue: "0.13.0", Datasource: "github-tags"}},
+			},
+		},
+		{
+			name:    "waza",
+			caseDir: "features-custom-managers/waza",
+			expects: []expect{
+				{dep: dep{DepName: "microsoft/waza", CurrentValue: "0.1.0", Datasource: "github-tags"}},
 			},
 		},
 	}
