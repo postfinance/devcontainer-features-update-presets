@@ -3,6 +3,7 @@
 This repository contains preset files for keeping versions of tools installed via our devcontainer-features up-to-date.
 
 Presets for the following tools are available:
+
 * [Renovate](https://docs.renovatebot.com)
 * [gonovate](https://github.com/Roemer/gonovate)
 
@@ -23,9 +24,9 @@ Extend the JSON preset from your Renovate configuration:
 
 ```json
 {
-	"extends": [
-		"github>postfinance/devcontainer-features-update-presets:renovate-preset"
-	]
+    "extends": [
+        "github>postfinance/devcontainer-features-update-presets:renovate-preset"
+    ]
 }
 ```
 
@@ -33,9 +34,9 @@ or with a fixed tag:
 
 ```json
 {
-	"extends": [
-		"github>postfinance/devcontainer-features-update-presets:renovate-preset#v1.0.0"
-	]
+    "extends": [
+        "github>postfinance/devcontainer-features-update-presets:renovate-preset#v1.0.0"
+    ]
 }
 ```
 

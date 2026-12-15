@@ -11,6 +11,14 @@ rules:
         - devcontainer
     managerConfig:
       devcontainerConfig:
+        ghcr.io/postfinance/devcontainer-features/apm:
+          - property: version
+            datasource: github-tags
+            dependencyName: microsoft/apm
+        ghcr.io/postfinance/devcontainer-features/aws-cli:
+          - property: version
+            datasource: github-tags
+            dependencyName: aws/aws-cli
         ghcr.io/postfinance/devcontainer-features/browsers:
           - property: chromeVersion
             datasource: browser-version
@@ -23,6 +31,16 @@ rules:
           - property: version
             datasource: github-tags
             dependencyName: anthropics/claude-code
+        ghcr.io/postfinance/devcontainer-features/docker-in:
+          - property: version
+            datasource: github-tags
+            dependencyName: docker/cli
+          - property: composeVersion
+            datasource: github-tags
+            dependencyName: docker/compose
+          - property: buildxVersion
+            datasource: github-tags
+            dependencyName: docker/buildx
         ghcr.io/postfinance/devcontainer-features/docker-out:
           - property: version
             datasource: github-tags
@@ -140,6 +158,10 @@ rules:
           - property: version
             datasource: github-tags
             dependencyName: hashicorp/vault
+        ghcr.io/postfinance/devcontainer-features/waza:
+          - property: version
+            datasource: github-tags
+            dependencyName: microsoft/waza
         ghcr.io/postfinance/devcontainer-features/zig:
           - property: version
             datasource: github-tags

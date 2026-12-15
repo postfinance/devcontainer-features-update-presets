@@ -24,6 +24,38 @@
     ////////////////////
     "customManagers": [
         ////////////////////////////////////////////////////////////////////////////////
+        // apm
+        ////////////////////////////////////////////////////////////////////////////////
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/apm:[^\"]+\":\\s*\\{[^}]*\"version\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "microsoft/apm"
+        },
+        ////////////////////////////////////////////////////////////////////////////////
+        // aws-cli
+        ////////////////////////////////////////////////////////////////////////////////
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/aws-cli:[^\"]+\":\\s*\\{[^}]*\"version\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "aws/aws-cli"
+        },
+        ////////////////////////////////////////////////////////////////////////////////
         // browsers
         ////////////////////////////////////////////////////////////////////////////////
         // chrome
@@ -88,6 +120,51 @@
             ],
             "datasourceTemplate": "github-tags",
             "depNameTemplate": "anthropics/claude-code"
+        },
+        ////////////////////////////////////////////////////////////////////////////////
+        // docker-in
+        ////////////////////////////////////////////////////////////////////////////////
+        // docker
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/docker-in:[^\"]+\":\\s*\\{[^}]*\"version\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "docker/cli"
+        },
+        // compose
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/docker-in:[^\"]+\":\\s*\\{[^}]*\"composeVersion\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "docker/compose"
+        },
+        // buildx
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/docker-in:[^\"]+\":\\s*\\{[^}]*\"buildxVersion\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "docker/buildx"
         },
         ////////////////////////////////////////////////////////////////////////////////
         // docker-out
@@ -603,6 +680,22 @@
             ],
             "datasourceTemplate": "github-tags",
             "depNameTemplate": "hashicorp/vault"
+        },
+        ////////////////////////////////////////////////////////////////////////////////
+        // waza
+        ////////////////////////////////////////////////////////////////////////////////
+        {
+            "customType": "regex",
+            "managerFilePatterns": [
+                "/^\\.devcontainer/devcontainer\\.json$/",
+                "/^\\.devcontainer\\.json$/",
+                "/^\\.devcontainer/[^/]+/devcontainer\\.json$/"
+            ],
+            "matchStrings": [
+                "\"[^\"]+/postfinance/devcontainer-features/waza:[^\"]+\":\\s*\\{[^}]*\"version\":\\s*\"(?<currentValue>[^\"]+)\""
+            ],
+            "datasourceTemplate": "github-tags",
+            "depNameTemplate": "microsoft/waza"
         },
         ////////////////////////////////////////////////////////////////////////////////
         // zig

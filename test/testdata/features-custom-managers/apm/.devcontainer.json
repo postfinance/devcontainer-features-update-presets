@@ -1,0 +1,8 @@
+{
+  "name": "custom-managers-apm",
+  "features": {
+    "ghcr.io/postfinance/devcontainer-features/apm:1": {
+      "version": "0.8.0"
+    }
+  }
+}
